@@ -1,4 +1,4 @@
-### 1. Description
+### 1. Features
 
 `StringFormatter` is a **FAST** Golang library (module) that helps to build text from templates.
 
